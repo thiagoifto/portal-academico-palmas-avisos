@@ -1,0 +1,30 @@
+# Execução exclusivamente na branch descartável de ensaio. Não é o check obrigatório.
+name: AVI-R7 ensaio isolado
+on:
+  push:
+    branches: [work05/avi-r7-check-ensaio-20261227]
+permissions:
+  contents: read
+jobs:
+  ensaio:
+    name: avi-r7-ensaio-isolado
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Testes de contrato e transição com dados sintéticos
+        shell: bash
+        env:
+          GIT_CONFIG_NOSYSTEM: '1'
+          GIT_CONFIG_GLOBAL: /dev/null
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          cd "$(mktemp -d)"
+          git init -q
+          git remote add origin https://github.com/thiagoifto/portal-academico-palmas-avisos.git
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:.github/avi/validar.py" > validar.py
+          git show "$GITHUB_SHA:.github/avi/test_validar.py" > test_validar.py
+          git show "$GITHUB_SHA:avisos.json" > base.json
+          PYTHONDONTWRITEBYTECODE=1 python3 test_validar.py
+          python3 -I validar.py --base base.json --head base.json
