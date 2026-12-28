@@ -1,0 +1,44 @@
+# Candidata NÃO ativada. Requer prova de vinculação inequívoca do check antes do merge.
+name: Avisos - validação confiável
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  validacao:
+    name: avi-adm-validacao-v1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Validar conteúdo sem executar código do PR
+        shell: bash
+        env:
+          GIT_CONFIG_NOSYSTEM: '1'
+          GIT_CONFIG_GLOBAL: /dev/null
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          cd "$(mktemp -d)"
+          git init -q
+          git remote add origin https://github.com/thiagoifto/portal-academico-palmas-avisos.git
+          python3 -I - <<'PY'
+          import json, os, re, subprocess
+          from pathlib import Path
+          e = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          p = e["pull_request"]
+          repo = "thiagoifto/portal-academico-palmas-avisos"
+          if e["repository"]["full_name"] != repo or p["base"]["repo"]["full_name"] != repo or p["base"]["ref"] != "main":
+              raise SystemExit("Base inválida")
+          if not p["head"]["repo"] or p["head"]["repo"]["full_name"] != repo or p["user"]["id"] != 307119144:
+              raise SystemExit("Origem não autorizada")
+          base, head = p["base"]["sha"], p["head"]["sha"]
+          if any(not re.fullmatch("[0-9a-f]{40}", s) for s in (base, head)) or base == head:
+              raise SystemExit("Referência inválida")
+          subprocess.run(["git", "fetch", "--no-tags", "--depth=2", "origin", base, head], check=True)
+          # A única cópia de código executada vem do SHA base confiável.
+          with open("trusted-validator.py", "wb") as out:
+              subprocess.run(["git", "show", base + ":.github/avi/validar.py"], stdout=out, check=True)
+          subprocess.run(["python3", "-I", "trusted-validator.py", "--event", os.environ["GITHUB_EVENT_PATH"]], check=True)
+          PY
