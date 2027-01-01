@@ -1,8 +1,8 @@
 {
  "versao": "avisos.v1",
- "origem": "Planilha oficial de avisos — GEAE Campus Palmas",
- "gerado_em": "2026-11-09T11:54:15-03:00",
- "hash": "db22c3d1e9777e0608ad6f5f074cb01c35c1da6faa4b96b70981b497dcf230c2",
+ "origem": "GEAE Campus Palmas — publicação assistida",
+ "gerado_em": "2027-01-01T16:16:00-03:00",
+ "hash": "675b49dcdf451aa67698a5fe8b194c3f6fff0d7ad9d083c9f0fac27abb20b9b2",
  "avisos": [
   {
    "id": "novo-servico-de-avisos-academicos-no-portal-20261108",
@@ -25,6 +25,62 @@
    "criado_em": "2026-11-08T08:20:30-03:00",
    "atualizado_em": "2026-11-09T11:53:37-03:00",
    "texto": "O IFTO — Campus Palmas disponibiliza, no Portal de Serviços Acadêmicos, a seção de Avisos Acadêmicos, destinada à divulgação de informações e comunicados de interesse da comunidade acadêmica.\n\nNesse espaço, estudantes poderão acompanhar orientações, atualizações e informações relacionadas aos serviços e procedimentos acadêmicos do Campus Palmas.\n\nOs avisos serão disponibilizados conforme sua publicação, com identificação do assunto, período de vigência e setor responsável.\n\nA nova seção integra as iniciativas de organização e ampliação do acesso às informações acadêmicas."
+  },
+  {
+   "id": "inscricoes-72-2026-palmas-2027-1",
+   "titulo": "Técnicos subsequentes — inscrições até 4 de janeiro",
+   "resumo": "Consulte o Edital 72/2026 do Campus Palmas e use o formulário de inscrição retificado. Confira também os documentos exigidos para reserva de vagas.",
+   "categoria": "editais",
+   "publico": [
+    "todos"
+   ],
+   "inicio": "2027-01-01T16:16:00-03:00",
+   "fim": "2027-01-05T00:00:00-03:00",
+   "estado": "publicado",
+   "prioridade": "importante",
+   "destaque": true,
+   "links": [
+    {
+     "rotulo": "Consultar edital e anexos",
+     "href": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-72-2026-seletivo-2027-1-dos-cursos-tecnicos-subsequentes"
+    }
+   ],
+   "servicos": [],
+   "editais": [
+    "edital-72-2026-tecnicos-subsequentes-2027-1"
+   ],
+   "contatos": [],
+   "setor": "GEAE",
+   "criado_em": "2027-01-01T16:16:00-03:00",
+   "atualizado_em": "2027-01-01T16:16:00-03:00"
+  },
+  {
+   "id": "inscricoes-74-2026-palmas-2027-1",
+   "titulo": "PROEJA — inscrições até 4 de janeiro",
+   "resumo": "O Edital 74/2026 do Campus Palmas prevê inscrição presencial ou on-line. Consulte os canais e horários de atendimento na página oficial.",
+   "categoria": "editais",
+   "publico": [
+    "todos"
+   ],
+   "inicio": "2027-01-01T16:16:00-03:00",
+   "fim": "2027-01-05T00:00:00-03:00",
+   "estado": "publicado",
+   "prioridade": "importante",
+   "destaque": true,
+   "links": [
+    {
+     "rotulo": "Consultar edital e anexos",
+     "href": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-74-2026-seletivo-dos-cursos-proeja-2027-1"
+    }
+   ],
+   "servicos": [],
+   "editais": [
+    "edital-74-2026-proeja-2027-1"
+   ],
+   "contatos": [],
+   "setor": "GEAE",
+   "criado_em": "2027-01-01T16:16:00-03:00",
+   "atualizado_em": "2027-01-01T16:16:00-03:00"
   }
  ]
 }
