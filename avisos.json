@@ -1,8 +1,8 @@
 {
  "versao": "avisos.v1",
  "origem": "GEAE Campus Palmas — publicação assistida",
- "gerado_em": "2027-01-01T16:16:00-03:00",
- "hash": "675b49dcdf451aa67698a5fe8b194c3f6fff0d7ad9d083c9f0fac27abb20b9b2",
+ "gerado_em": "2027-01-01T18:16:00-03:00",
+ "hash": "c94f83bb11147730d108ac71b9d59c3d8124817afdc85fa32b85f1ce1c9cd546",
  "avisos": [
   {
    "id": "novo-servico-de-avisos-academicos-no-portal-20261108",
@@ -81,6 +81,38 @@
    "setor": "GEAE",
    "criado_em": "2027-01-01T16:16:00-03:00",
    "atualizado_em": "2027-01-01T16:16:00-03:00"
+  },
+  {
+   "id": "profuncionario-78-2026-retificacao-02",
+   "titulo": "Secretaria Escolar e Multimeios Didáticos — inscrições até 20 de janeiro",
+   "resumo": "O Campus Palmas prorrogou as inscrições on-line para os cursos técnicos subsequentes a distância do Profuncionário. Confira os requisitos do Edital 78/2026 e o novo cronograma da Retificação 02.",
+   "categoria": "editais",
+   "publico": [
+    "todos"
+   ],
+   "inicio": "2027-01-01T18:16:00-03:00",
+   "fim": "2027-01-21T00:00:00-03:00",
+   "estado": "publicado",
+   "prioridade": "importante",
+   "destaque": true,
+   "links": [
+    {
+     "rotulo": "Consultar edital e inscrição",
+     "href": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead"
+    },
+    {
+     "rotulo": "Retificação 02 (PDF)",
+     "href": "https://portal.ifto.edu.br/palmas/campus-palmas/seletivos-palmas/edital-no-78-2026-processo-seletivo-simplificado-para-ingresso-nos-cursos-tecnicos-subsequentes-em-secretaria-escolar-e-multimeios-didaticos-modalidade-a-distancia-ead/edital-78-2026-campus-palmas-retificacao-anexo-i.pdf"
+    }
+   ],
+   "servicos": [],
+   "editais": [
+    "edital-78-2026-tecnicos-subsequentes-ead"
+   ],
+   "contatos": [],
+   "setor": "GEAE",
+   "criado_em": "2027-01-01T18:16:00-03:00",
+   "atualizado_em": "2027-01-01T18:16:00-03:00"
   }
  ]
 }
